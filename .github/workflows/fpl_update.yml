@@ -3,7 +3,7 @@ name: FPL Weekly Data Update
 
 on:
   schedule:
-    - cron: '0 12 * * 5'
+    - cron: '0 10 * * *'
   workflow_dispatch:
 
 permissions:
@@ -31,7 +31,23 @@ jobs:
         run: python collect_fpl.py
 
       - name: Collect world top-50 FPL managers
-        run: python collect_fpl_elite.py
+        run: |
+          python - <<'PY'
+          import json
+          import subprocess
+          from pathlib import Path
+
+          summary = json.loads(Path("data/fpl_summary.json").read_text())
+          path = Path("data/fpl_elite_managers.json")
+          previous = json.loads(path.read_text()) if path.exists() else {}
+          managers = previous.get("managers", [])
+          if (previous.get("completed_gameweek") != summary.get("completed_gameweek")
+              or len(managers) != 50
+              or any(m.get("unavailable") or len(m.get("last_finished_week_picks", [])) != 15 for m in managers)):
+              subprocess.run(["python", "collect_fpl_elite.py"], check=True)
+          else:
+              print("Elite snapshot already complete for this gameweek")
+          PY
 
       - name: Save updated data
         run: |
