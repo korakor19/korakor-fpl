@@ -5,6 +5,10 @@ on:
   schedule:
     - cron: '0 10 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/fpl_update.yml'
 
 permissions:
   contents: write
@@ -21,6 +25,10 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: true
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -59,5 +67,8 @@ jobs:
             echo "No changes to save"
           else
             git commit -m "Update FPL data"
-            git push
+            git pull --rebase origin main
+            git push origin HEAD:main
+            git fetch origin main
+            git merge-base --is-ancestor HEAD origin/main
           fi
