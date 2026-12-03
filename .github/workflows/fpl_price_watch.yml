@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: '0 3 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/fpl_price_watch.yml'
 
 permissions:
   contents: write
@@ -20,6 +24,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
+          ref: main
+          fetch-depth: 0
           persist-credentials: true
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -36,5 +42,8 @@ jobs:
             echo "No price updates"
           else
             git commit -m "Update daily FPL price history"
-            git push
+            git pull --rebase origin main
+            git push origin HEAD:main
+            git fetch origin main
+            git merge-base --is-ancestor HEAD origin/main
           fi
