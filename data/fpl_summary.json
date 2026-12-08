@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T11:07:57.574602+00:00",
+  "updated_at": "2026-12-08T10:55:08.816601+00:00",
   "data_note": "Squads/picks reflect the latest finished gameweek only. Unconfirmed pre-deadline transfers, free transfers, bank balance and chip selection are not available here.",
-  "completed_gameweek": 13,
+  "completed_gameweek": 14,
   "next_gameweek": {
     "id": 15,
     "deadline_time": "2026-12-12T13:30:00Z",
@@ -64,7 +64,7 @@
     "KoraKor FC": {
       "team_id": 5556298,
       "overall_points": 834,
-      "overall_rank": 933710,
+      "overall_rank": 933708,
       "last_finished_week_picks": [
         {
           "id": 109,
@@ -77,21 +77,11 @@
           "vice_captain": false
         },
         {
-          "id": 112,
-          "name": "Van Hecke",
-          "club": "TOT",
+          "id": 566,
+          "name": "Silva",
+          "club": "BOU",
           "position": 2,
           "squad_position": 2,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false
-        },
-        {
-          "id": 334,
-          "name": "Muharemović",
-          "club": "LEE",
-          "position": 2,
-          "squad_position": 3,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false
@@ -101,17 +91,17 @@
           "name": "De Cuyper",
           "club": "BHA",
           "position": 2,
-          "squad_position": 4,
+          "squad_position": 3,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false
         },
         {
-          "id": 154,
-          "name": "Palmer",
-          "club": "CHE",
-          "position": 3,
-          "squad_position": 5,
+          "id": 334,
+          "name": "Muharemović",
+          "club": "LEE",
+          "position": 2,
+          "squad_position": 4,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false
@@ -120,6 +110,16 @@
           "id": 366,
           "name": "Wirtz",
           "club": "LIV",
+          "position": 3,
+          "squad_position": 5,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false
+        },
+        {
+          "id": 68,
+          "name": "Tavernier",
+          "club": "BOU",
           "position": 3,
           "squad_position": 6,
           "multiplier": 1,
@@ -137,21 +137,11 @@
           "vice_captain": false
         },
         {
-          "id": 68,
-          "name": "Tavernier",
-          "club": "BOU",
+          "id": 453,
+          "name": "Barnes",
+          "club": "NEW",
           "position": 3,
           "squad_position": 8,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false
-        },
-        {
-          "id": 166,
-          "name": "N.Jackson",
-          "club": "AVL",
-          "position": 4,
-          "squad_position": 9,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false
@@ -161,7 +151,7 @@
           "name": "Haaland",
           "club": "MCI",
           "position": 4,
-          "squad_position": 10,
+          "squad_position": 9,
           "multiplier": 2,
           "captain": true,
           "vice_captain": false
@@ -170,6 +160,16 @@
           "id": 379,
           "name": "Isak",
           "club": "LIV",
+          "position": 4,
+          "squad_position": 10,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false
+        },
+        {
+          "id": 166,
+          "name": "N.Jackson",
+          "club": "AVL",
           "position": 4,
           "squad_position": 11,
           "multiplier": 1,
@@ -187,9 +187,9 @@
           "vice_captain": false
         },
         {
-          "id": 15,
-          "name": "Ødegaard",
-          "club": "ARS",
+          "id": 154,
+          "name": "Palmer",
+          "club": "CHE",
           "position": 3,
           "squad_position": 13,
           "multiplier": 0,
@@ -197,9 +197,9 @@
           "vice_captain": false
         },
         {
-          "id": 31,
-          "name": "Konsa",
-          "club": "ARS",
+          "id": 112,
+          "name": "Van Hecke",
+          "club": "TOT",
           "position": 2,
           "squad_position": 14,
           "multiplier": 0,
@@ -218,19 +218,19 @@
         }
       ],
       "last_finished_week_entry_history": {
-        "event": 13,
-        "points": 52,
-        "total_points": 790,
-        "rank": 2214417,
-        "rank_sort": 2304493,
-        "overall_rank": 813699,
-        "percentile_rank": 20,
-        "overall_rank_percentage": "7",
-        "bank": 3,
-        "value": 1045,
-        "event_transfers": 0,
+        "event": 14,
+        "points": 44,
+        "total_points": 834,
+        "rank": 6876792,
+        "rank_sort": 6902561,
+        "overall_rank": 933710,
+        "percentile_rank": 65,
+        "overall_rank_percentage": "8",
+        "bank": 4,
+        "value": 1046,
+        "event_transfers": 2,
         "event_transfers_cost": 0,
-        "points_on_bench": 3
+        "points_on_bench": 17
       },
       "chips_used": [
         {
@@ -373,7 +373,7 @@
           "total_points": 834,
           "rank": 6876792,
           "rank_sort": 6902561,
-          "overall_rank": 926552,
+          "overall_rank": 933710,
           "percentile_rank": 65,
           "overall_rank_percentage": "8",
           "bank": 4,
@@ -387,7 +387,7 @@
     "kermitspor": {
       "team_id": 1713117,
       "overall_points": 834,
-      "overall_rank": 924026,
+      "overall_rank": 924025,
       "last_finished_week_picks": [
         {
           "id": 109,
@@ -410,9 +410,9 @@
           "vice_captain": false
         },
         {
-          "id": 87,
-          "name": "Ajer",
-          "club": "BRE",
+          "id": 566,
+          "name": "Silva",
+          "club": "BOU",
           "position": 2,
           "squad_position": 3,
           "multiplier": 1,
@@ -430,14 +430,14 @@
           "vice_captain": false
         },
         {
-          "id": 68,
-          "name": "Tavernier",
-          "club": "BOU",
+          "id": 368,
+          "name": "Szoboszlai",
+          "club": "LIV",
           "position": 3,
           "squad_position": 5,
           "multiplier": 1,
           "captain": false,
-          "vice_captain": false
+          "vice_captain": true
         },
         {
           "id": 40,
@@ -460,21 +460,11 @@
           "vice_captain": false
         },
         {
-          "id": 368,
-          "name": "Szoboszlai",
-          "club": "LIV",
+          "id": 68,
+          "name": "Tavernier",
+          "club": "BOU",
           "position": 3,
           "squad_position": 8,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": true
-        },
-        {
-          "id": 166,
-          "name": "N.Jackson",
-          "club": "AVL",
-          "position": 4,
-          "squad_position": 9,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false
@@ -483,6 +473,16 @@
           "id": 379,
           "name": "Isak",
           "club": "LIV",
+          "position": 4,
+          "squad_position": 9,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false
+        },
+        {
+          "id": 166,
+          "name": "N.Jackson",
+          "club": "AVL",
           "position": 4,
           "squad_position": 10,
           "multiplier": 1,
@@ -520,9 +520,9 @@
           "vice_captain": false
         },
         {
-          "id": 31,
-          "name": "Konsa",
-          "club": "ARS",
+          "id": 586,
+          "name": "Mendy",
+          "club": "HUL",
           "position": 2,
           "squad_position": 14,
           "multiplier": 0,
@@ -530,9 +530,9 @@
           "vice_captain": false
         },
         {
-          "id": 586,
-          "name": "Mendy",
-          "club": "HUL",
+          "id": 87,
+          "name": "Ajer",
+          "club": "BRE",
           "position": 2,
           "squad_position": 15,
           "multiplier": 0,
@@ -541,19 +541,19 @@
         }
       ],
       "last_finished_week_entry_history": {
-        "event": 13,
-        "points": 52,
-        "total_points": 792,
-        "rank": 2520949,
-        "rank_sort": 2521675,
-        "overall_rank": 759626,
-        "percentile_rank": 25,
-        "overall_rank_percentage": "7",
-        "bank": 20,
-        "value": 1036,
-        "event_transfers": 4,
+        "event": 14,
+        "points": 42,
+        "total_points": 834,
+        "rank": 7594752,
+        "rank_sort": 7610618,
+        "overall_rank": 924026,
+        "percentile_rank": 70,
+        "overall_rank_percentage": "8",
+        "bank": 14,
+        "value": 1034,
+        "event_transfers": 1,
         "event_transfers_cost": 0,
-        "points_on_bench": 9
+        "points_on_bench": 13
       },
       "chips_used": [
         {
@@ -691,7 +691,7 @@
           "total_points": 834,
           "rank": 7594752,
           "rank_sort": 7610618,
-          "overall_rank": 916919,
+          "overall_rank": 924026,
           "percentile_rank": 70,
           "overall_rank_percentage": "8",
           "bank": 14,
@@ -705,7 +705,7 @@
     "Al Habibi FC": {
       "team_id": 5478165,
       "overall_points": 814,
-      "overall_rank": 1506161,
+      "overall_rank": 1506159,
       "last_finished_week_picks": [
         {
           "id": 1,
@@ -748,9 +748,9 @@
           "vice_captain": false
         },
         {
-          "id": 40,
-          "name": "Rogers",
-          "club": "CHE",
+          "id": 480,
+          "name": "Gibbs-White",
+          "club": "NFO",
           "position": 3,
           "squad_position": 5,
           "multiplier": 1,
@@ -828,20 +828,20 @@
           "vice_captain": false
         },
         {
-          "id": 286,
-          "name": "Belloumi",
-          "club": "HUL",
-          "position": 3,
+          "id": 330,
+          "name": "Bogle",
+          "club": "LEE",
+          "position": 2,
           "squad_position": 13,
           "multiplier": 0,
           "captain": false,
           "vice_captain": false
         },
         {
-          "id": 330,
-          "name": "Bogle",
-          "club": "LEE",
-          "position": 2,
+          "id": 286,
+          "name": "Belloumi",
+          "club": "HUL",
+          "position": 3,
           "squad_position": 14,
           "multiplier": 0,
           "captain": false,
@@ -859,19 +859,19 @@
         }
       ],
       "last_finished_week_entry_history": {
-        "event": 13,
-        "points": 42,
-        "total_points": 768,
-        "rank": 6572656,
-        "rank_sort": 6610321,
-        "overall_rank": 1434186,
-        "percentile_rank": 60,
+        "event": 14,
+        "points": 46,
+        "total_points": 814,
+        "rank": 6044072,
+        "rank_sort": 6080379,
+        "overall_rank": 1506160,
+        "percentile_rank": 55,
         "overall_rank_percentage": "13",
-        "bank": 10,
+        "bank": 11,
         "value": 1036,
         "event_transfers": 1,
         "event_transfers_cost": 0,
-        "points_on_bench": 15
+        "points_on_bench": 19
       },
       "chips_used": [],
       "recent_transfers": [
@@ -1003,7 +1003,7 @@
           "total_points": 814,
           "rank": 6044072,
           "rank_sort": 6080379,
-          "overall_rank": 1490583,
+          "overall_rank": 1506160,
           "percentile_rank": 55,
           "overall_rank_percentage": "13",
           "bank": 11,
@@ -1017,7 +1017,7 @@
     "Munich JK": {
       "team_id": 6240087,
       "overall_points": 725,
-      "overall_rank": 5389021,
+      "overall_rank": 5389005,
       "last_finished_week_picks": [
         {
           "id": 567,
@@ -1050,11 +1050,21 @@
           "vice_captain": false
         },
         {
-          "id": 388,
-          "name": "Guéhi",
-          "club": "MCI",
+          "id": 330,
+          "name": "Bogle",
+          "club": "LEE",
           "position": 2,
           "squad_position": 4,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false
+        },
+        {
+          "id": 124,
+          "name": "Groß",
+          "club": "BHA",
+          "position": 3,
+          "squad_position": 5,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false
@@ -1064,17 +1074,17 @@
           "name": "Rogers",
           "club": "CHE",
           "position": 3,
-          "squad_position": 5,
+          "squad_position": 6,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false
         },
         {
-          "id": 86,
-          "name": "Lewis-Potter",
-          "club": "BRE",
+          "id": 399,
+          "name": "Cherki",
+          "club": "MCI",
           "position": 3,
-          "squad_position": 6,
+          "squad_position": 7,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false
@@ -1083,16 +1093,6 @@
           "id": 427,
           "name": "Mbeumo",
           "club": "MUN",
-          "position": 3,
-          "squad_position": 7,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false
-        },
-        {
-          "id": 124,
-          "name": "Groß",
-          "club": "BHA",
           "position": 3,
           "squad_position": 8,
           "multiplier": 1,
@@ -1140,9 +1140,9 @@
           "vice_captain": false
         },
         {
-          "id": 399,
-          "name": "Cherki",
-          "club": "MCI",
+          "id": 86,
+          "name": "Lewis-Potter",
+          "club": "BRE",
           "position": 3,
           "squad_position": 13,
           "multiplier": 0,
@@ -1150,9 +1150,9 @@
           "vice_captain": false
         },
         {
-          "id": 330,
-          "name": "Bogle",
-          "club": "LEE",
+          "id": 388,
+          "name": "Guéhi",
+          "club": "MCI",
           "position": 2,
           "squad_position": 14,
           "multiplier": 0,
@@ -1171,19 +1171,19 @@
         }
       ],
       "last_finished_week_entry_history": {
-        "event": 13,
-        "points": 40,
-        "total_points": 694,
-        "rank": 7094267,
-        "rank_sort": 7251284,
-        "overall_rank": 4602834,
-        "percentile_rank": 65,
-        "overall_rank_percentage": "41",
+        "event": 14,
+        "points": 31,
+        "total_points": 725,
+        "rank": 10656857,
+        "rank_sort": 10702976,
+        "overall_rank": 5389021,
+        "percentile_rank": 95,
+        "overall_rank_percentage": "48",
         "bank": 12,
-        "value": 1002,
+        "value": 1001,
         "event_transfers": 0,
         "event_transfers_cost": 0,
-        "points_on_bench": 2
+        "points_on_bench": 7
       },
       "chips_used": [],
       "recent_transfers": [
@@ -1315,9 +1315,9 @@
           "total_points": 725,
           "rank": 10656857,
           "rank_sort": 10702976,
-          "overall_rank": 5295709,
+          "overall_rank": 5389021,
           "percentile_rank": 95,
-          "overall_rank_percentage": "47",
+          "overall_rank_percentage": "48",
           "bank": 12,
           "value": 1001,
           "event_transfers": 0,
@@ -1329,7 +1329,7 @@
     "titalyano": {
       "team_id": 8868593,
       "overall_points": 759,
-      "overall_rank": 3767304,
+      "overall_rank": 3767293,
       "last_finished_week_picks": [
         {
           "id": 496,
@@ -1342,9 +1342,9 @@
           "vice_captain": false
         },
         {
-          "id": 112,
-          "name": "Van Hecke",
-          "club": "TOT",
+          "id": 115,
+          "name": "De Cuyper",
+          "club": "BHA",
           "position": 2,
           "squad_position": 2,
           "multiplier": 1,
@@ -1352,9 +1352,9 @@
           "vice_captain": false
         },
         {
-          "id": 115,
-          "name": "De Cuyper",
-          "club": "BHA",
+          "id": 8,
+          "name": "Calafiori",
+          "club": "ARS",
           "position": 2,
           "squad_position": 3,
           "multiplier": 1,
@@ -1362,9 +1362,9 @@
           "vice_captain": false
         },
         {
-          "id": 579,
-          "name": "Araujo",
-          "club": "LIV",
+          "id": 112,
+          "name": "Van Hecke",
+          "club": "TOT",
           "position": 2,
           "squad_position": 4,
           "multiplier": 1,
@@ -1372,13 +1372,13 @@
           "vice_captain": false
         },
         {
-          "id": 124,
-          "name": "Groß",
-          "club": "BHA",
+          "id": 426,
+          "name": "B.Fernandes",
+          "club": "MUN",
           "position": 3,
           "squad_position": 5,
-          "multiplier": 1,
-          "captain": false,
+          "multiplier": 2,
+          "captain": true,
           "vice_captain": false
         },
         {
@@ -1392,24 +1392,24 @@
           "vice_captain": false
         },
         {
-          "id": 366,
-          "name": "Wirtz",
-          "club": "LIV",
-          "position": 3,
-          "squad_position": 7,
-          "multiplier": 2,
-          "captain": true,
-          "vice_captain": false
-        },
-        {
           "id": 453,
           "name": "Barnes",
           "club": "NEW",
           "position": 3,
-          "squad_position": 8,
+          "squad_position": 7,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false
+        },
+        {
+          "id": 366,
+          "name": "Wirtz",
+          "club": "LIV",
+          "position": 3,
+          "squad_position": 8,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": true
         },
         {
           "id": 166,
@@ -1452,19 +1452,19 @@
           "vice_captain": false
         },
         {
-          "id": 399,
-          "name": "Cherki",
-          "club": "MCI",
+          "id": 124,
+          "name": "Groß",
+          "club": "BHA",
           "position": 3,
           "squad_position": 13,
           "multiplier": 0,
           "captain": false,
-          "vice_captain": true
+          "vice_captain": false
         },
         {
-          "id": 8,
-          "name": "Calafiori",
-          "club": "ARS",
+          "id": 579,
+          "name": "Araujo",
+          "club": "LIV",
           "position": 2,
           "squad_position": 14,
           "multiplier": 0,
@@ -1483,19 +1483,19 @@
         }
       ],
       "last_finished_week_entry_history": {
-        "event": 13,
-        "points": 56,
-        "total_points": 702,
-        "rank": 1360830,
-        "rank_sort": 1403257,
-        "overall_rank": 4210438,
-        "percentile_rank": 15,
-        "overall_rank_percentage": "37",
-        "bank": 54,
+        "event": 14,
+        "points": 57,
+        "total_points": 759,
+        "rank": 2601070,
+        "rank_sort": 2631484,
+        "overall_rank": 3767303,
+        "percentile_rank": 25,
+        "overall_rank_percentage": "33",
+        "bank": 14,
         "value": 1028,
         "event_transfers": 1,
         "event_transfers_cost": 0,
-        "points_on_bench": 2
+        "points_on_bench": 11
       },
       "chips_used": [
         {
@@ -1633,7 +1633,7 @@
           "total_points": 759,
           "rank": 2601070,
           "rank_sort": 2631484,
-          "overall_rank": 3707189,
+          "overall_rank": 3767303,
           "percentile_rank": 25,
           "overall_rank_percentage": "33",
           "bank": 14,
@@ -1647,7 +1647,7 @@
     "SV Cheesebaden": {
       "team_id": 5870944,
       "overall_points": 703,
-      "overall_rank": 6383808,
+      "overall_rank": 6383787,
       "last_finished_week_picks": [
         {
           "id": 572,
@@ -1660,9 +1660,9 @@
           "vice_captain": false
         },
         {
-          "id": 31,
-          "name": "Konsa",
-          "club": "ARS",
+          "id": 330,
+          "name": "Bogle",
+          "club": "LEE",
           "position": 2,
           "squad_position": 2,
           "multiplier": 1,
@@ -1680,11 +1680,21 @@
           "vice_captain": false
         },
         {
-          "id": 112,
-          "name": "Van Hecke",
-          "club": "TOT",
+          "id": 60,
+          "name": "Hill",
+          "club": "BOU",
           "position": 2,
           "squad_position": 4,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false
+        },
+        {
+          "id": 453,
+          "name": "Barnes",
+          "club": "NEW",
+          "position": 3,
+          "squad_position": 5,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false
@@ -1694,27 +1704,7 @@
           "name": "McGinn",
           "club": "AVL",
           "position": 3,
-          "squad_position": 5,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false
-        },
-        {
-          "id": 53,
-          "name": "Manzambi",
-          "club": "AVL",
-          "position": 3,
           "squad_position": 6,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false
-        },
-        {
-          "id": 154,
-          "name": "Palmer",
-          "club": "CHE",
-          "position": 3,
-          "squad_position": 7,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false
@@ -1724,19 +1714,29 @@
           "name": "Wirtz",
           "club": "LIV",
           "position": 3,
+          "squad_position": 7,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false
+        },
+        {
+          "id": 53,
+          "name": "Manzambi",
+          "club": "AVL",
+          "position": 3,
           "squad_position": 8,
           "multiplier": 1,
           "captain": false,
-          "vice_captain": true
+          "vice_captain": false
         },
         {
-          "id": 411,
-          "name": "Haaland",
-          "club": "MCI",
+          "id": 79,
+          "name": "Evanilson",
+          "club": "BOU",
           "position": 4,
           "squad_position": 9,
-          "multiplier": 2,
-          "captain": true,
+          "multiplier": 1,
+          "captain": false,
           "vice_captain": false
         },
         {
@@ -1747,16 +1747,16 @@
           "squad_position": 10,
           "multiplier": 1,
           "captain": false,
-          "vice_captain": false
+          "vice_captain": true
         },
         {
-          "id": 79,
-          "name": "Evanilson",
-          "club": "BOU",
+          "id": 411,
+          "name": "Haaland",
+          "club": "MCI",
           "position": 4,
           "squad_position": 11,
-          "multiplier": 1,
-          "captain": false,
+          "multiplier": 2,
+          "captain": true,
           "vice_captain": false
         },
         {
@@ -1770,11 +1770,21 @@
           "vice_captain": false
         },
         {
-          "id": 399,
-          "name": "Cherki",
-          "club": "MCI",
+          "id": 154,
+          "name": "Palmer",
+          "club": "CHE",
           "position": 3,
           "squad_position": 13,
+          "multiplier": 0,
+          "captain": false,
+          "vice_captain": false
+        },
+        {
+          "id": 112,
+          "name": "Van Hecke",
+          "club": "TOT",
+          "position": 2,
+          "squad_position": 14,
           "multiplier": 0,
           "captain": false,
           "vice_captain": false
@@ -1784,16 +1794,6 @@
           "name": "Calafiori",
           "club": "ARS",
           "position": 2,
-          "squad_position": 14,
-          "multiplier": 0,
-          "captain": false,
-          "vice_captain": false
-        },
-        {
-          "id": 330,
-          "name": "Bogle",
-          "club": "LEE",
-          "position": 2,
           "squad_position": 15,
           "multiplier": 0,
           "captain": false,
@@ -1801,19 +1801,19 @@
         }
       ],
       "last_finished_week_entry_history": {
-        "event": 13,
-        "points": 44,
-        "total_points": 665,
-        "rank": 5679975,
-        "rank_sort": 5729700,
-        "overall_rank": 5957807,
-        "percentile_rank": 55,
-        "overall_rank_percentage": "53",
-        "bank": 5,
-        "value": 1027,
-        "event_transfers": 1,
-        "event_transfers_cost": 0,
-        "points_on_bench": 1
+        "event": 14,
+        "points": 42,
+        "total_points": 703,
+        "rank": 7654027,
+        "rank_sort": 7679059,
+        "overall_rank": 6383809,
+        "percentile_rank": 70,
+        "overall_rank_percentage": "56",
+        "bank": 8,
+        "value": 1026,
+        "event_transfers": 2,
+        "event_transfers_cost": 4,
+        "points_on_bench": 11
       },
       "chips_used": [
         {
@@ -1956,9 +1956,9 @@
           "total_points": 703,
           "rank": 7654027,
           "rank_sort": 7679059,
-          "overall_rank": 6274228,
+          "overall_rank": 6383809,
           "percentile_rank": 70,
-          "overall_rank_percentage": "55",
+          "overall_rank_percentage": "56",
           "bank": 8,
           "value": 1026,
           "event_transfers": 2,
@@ -2116,39 +2116,39 @@
       "club": "ARS",
       "position": 1,
       "now_cost": 62,
-      "form": "2.8",
+      "form": "2.0",
       "total_points": 68,
       "minutes": 1239,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "42.8"
+      "selected_by_percent": "42.7"
     },
     "4": {
       "name": "Gabriel",
       "club": "ARS",
       "position": 2,
       "now_cost": 82,
-      "form": "4.4",
+      "form": "3.5",
       "total_points": 80,
       "minutes": 1260,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "28.2"
+      "selected_by_percent": "28.4"
     },
     "8": {
       "name": "Calafiori",
       "club": "ARS",
       "position": 2,
       "now_cost": 57,
-      "form": "1.8",
+      "form": "0.8",
       "total_points": 60,
       "minutes": 962,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "42.0"
+      "selected_by_percent": "41.8"
     },
     "12": {
       "name": "Saka",
@@ -2168,26 +2168,26 @@
       "club": "ARS",
       "position": 3,
       "now_cost": 66,
-      "form": "4.2",
+      "form": "2.5",
       "total_points": 60,
       "minutes": 1121,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "14.9"
+      "selected_by_percent": "14.8"
     },
     "31": {
       "name": "Konsa",
       "club": "ARS",
       "position": 2,
       "now_cost": 48,
-      "form": "2.6",
+      "form": "1.2",
       "total_points": 62,
       "minutes": 1001,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "21.8"
+      "selected_by_percent": "21.7"
     },
     "40": {
       "name": "Rogers",
@@ -2200,7 +2200,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "43.7"
+      "selected_by_percent": "43.3"
     },
     "45": {
       "name": "McGinn",
@@ -2226,7 +2226,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "9.3"
+      "selected_by_percent": "9.2"
     },
     "60": {
       "name": "Hill",
@@ -2252,7 +2252,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "38.1"
+      "selected_by_percent": "37.9"
     },
     "79": {
       "name": "Evanilson",
@@ -2265,7 +2265,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "31.8"
+      "selected_by_percent": "31.7"
     },
     "86": {
       "name": "Lewis-Potter",
@@ -2278,7 +2278,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "2.3"
+      "selected_by_percent": "2.4"
     },
     "87": {
       "name": "Ajer",
@@ -2291,7 +2291,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "5.1"
+      "selected_by_percent": "5.2"
     },
     "94": {
       "name": "Schade",
@@ -2317,7 +2317,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "26.6"
+      "selected_by_percent": "26.7"
     },
     "112": {
       "name": "Van Hecke",
@@ -2369,7 +2369,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "5.7"
+      "selected_by_percent": "5.6"
     },
     "154": {
       "name": "Palmer",
@@ -2382,7 +2382,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "17.9"
+      "selected_by_percent": "17.8"
     },
     "165": {
       "name": "João Pedro",
@@ -2395,7 +2395,7 @@
       "status": "i",
       "chance_of_playing_next_round": 0,
       "news": "Thigh injury - Unknown return date",
-      "selected_by_percent": "23.5"
+      "selected_by_percent": "23.4"
     },
     "166": {
       "name": "N.Jackson",
@@ -2408,7 +2408,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "33.5"
+      "selected_by_percent": "33.2"
     },
     "204": {
       "name": "Mitchell",
@@ -2421,7 +2421,7 @@
       "status": "d",
       "chance_of_playing_next_round": 75,
       "news": "Unspecified injury - 75% chance of playing",
-      "selected_by_percent": "3.5"
+      "selected_by_percent": "3.4"
     },
     "212": {
       "name": "Hughes",
@@ -2434,7 +2434,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "4.9"
+      "selected_by_percent": "5.0"
     },
     "229": {
       "name": "Tarkowski",
@@ -2454,7 +2454,7 @@
       "club": "FUL",
       "position": 1,
       "now_cost": 45,
-      "form": "2.0",
+      "form": "1.8",
       "total_points": 46,
       "minutes": 1260,
       "status": "a",
@@ -2493,7 +2493,7 @@
       "club": "HUL",
       "position": 3,
       "now_cost": 51,
-      "form": "3.8",
+      "form": "4.8",
       "total_points": 67,
       "minutes": 959,
       "status": "a",
@@ -2519,20 +2519,20 @@
       "club": "LEE",
       "position": 2,
       "now_cost": 49,
-      "form": "3.6",
+      "form": "2.8",
       "total_points": 69,
       "minutes": 1075,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "11.8"
+      "selected_by_percent": "11.7"
     },
     "334": {
       "name": "Muharemović",
       "club": "LEE",
       "position": 2,
       "now_cost": 53,
-      "form": "5.0",
+      "form": "3.8",
       "total_points": 71,
       "minutes": 1260,
       "status": "a",
@@ -2545,7 +2545,7 @@
       "club": "LEE",
       "position": 3,
       "now_cost": 59,
-      "form": "0.8",
+      "form": "1.0",
       "total_points": 37,
       "minutes": 771,
       "status": "a",
@@ -2558,13 +2558,13 @@
       "club": "LEE",
       "position": 4,
       "now_cost": 63,
-      "form": "6.6",
+      "form": "7.8",
       "total_points": 70,
       "minutes": 1209,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "24.0"
+      "selected_by_percent": "24.2"
     },
     "356": {
       "name": "Virgil",
@@ -2590,7 +2590,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "33.1"
+      "selected_by_percent": "33.4"
     },
     "367": {
       "name": "Gakpo",
@@ -2629,14 +2629,14 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "29.1"
+      "selected_by_percent": "29.0"
     },
     "387": {
       "name": "O'Reilly",
       "club": "MCI",
       "position": 2,
       "now_cost": 62,
-      "form": "3.2",
+      "form": "3.8",
       "total_points": 30,
       "minutes": 543,
       "status": "a",
@@ -2649,7 +2649,7 @@
       "club": "MCI",
       "position": 2,
       "now_cost": 59,
-      "form": "3.0",
+      "form": "3.8",
       "total_points": 52,
       "minutes": 1080,
       "status": "a",
@@ -2662,7 +2662,7 @@
       "club": "MCI",
       "position": 2,
       "now_cost": 55,
-      "form": "2.8",
+      "form": "3.5",
       "total_points": 58,
       "minutes": 916,
       "status": "a",
@@ -2675,13 +2675,13 @@
       "club": "MCI",
       "position": 3,
       "now_cost": 81,
-      "form": "0.8",
+      "form": "1.0",
       "total_points": 41,
       "minutes": 646,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "5.1"
+      "selected_by_percent": "5.2"
     },
     "398": {
       "name": "Foden",
@@ -2701,13 +2701,13 @@
       "club": "MCI",
       "position": 3,
       "now_cost": 75,
-      "form": "2.2",
+      "form": "0.5",
       "total_points": 56,
       "minutes": 595,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "21.6"
+      "selected_by_percent": "21.4"
     },
     "401": {
       "name": "Marmoush",
@@ -2727,7 +2727,7 @@
       "club": "MCI",
       "position": 4,
       "now_cost": 158,
-      "form": "5.4",
+      "form": "6.2",
       "total_points": 95,
       "minutes": 1249,
       "status": "a",
@@ -2744,9 +2744,9 @@
       "total_points": 20,
       "minutes": 605,
       "status": "d",
-      "chance_of_playing_next_round": 50,
-      "news": "Unspecified injury - 50% chance of playing",
-      "selected_by_percent": "2.9"
+      "chance_of_playing_next_round": 75,
+      "news": "Unspecified injury - 75% chance of playing",
+      "selected_by_percent": "2.8"
     },
     "426": {
       "name": "B.Fernandes",
@@ -2759,7 +2759,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "20.3"
+      "selected_by_percent": "20.6"
     },
     "427": {
       "name": "Mbeumo",
@@ -2772,7 +2772,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "13.3"
+      "selected_by_percent": "13.2"
     },
     "428": {
       "name": "Cunha",
@@ -2785,7 +2785,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "5.7"
+      "selected_by_percent": "5.8"
     },
     "441": {
       "name": "Obi",
@@ -2824,14 +2824,14 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "17.1"
+      "selected_by_percent": "17.2"
     },
     "452": {
       "name": "Bruno G.",
       "club": "ARS",
       "position": 3,
       "now_cost": 67,
-      "form": "2.4",
+      "form": "2.2",
       "total_points": 37,
       "minutes": 685,
       "status": "a",
@@ -2844,20 +2844,20 @@
       "club": "NEW",
       "position": 3,
       "now_cost": 64,
-      "form": "7.0",
+      "form": "8.2",
       "total_points": 77,
       "minutes": 1246,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "21.1"
+      "selected_by_percent": "21.5"
     },
     "454": {
       "name": "Elanga",
       "club": "NEW",
       "position": 3,
       "now_cost": 60,
-      "form": "2.6",
+      "form": "3.0",
       "total_points": 34,
       "minutes": 629,
       "status": "a",
@@ -2870,33 +2870,33 @@
       "club": "NEW",
       "position": 4,
       "now_cost": 58,
-      "form": "0.8",
+      "form": "0.5",
       "total_points": 24,
       "minutes": 761,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "6.4"
+      "selected_by_percent": "6.3"
     },
     "480": {
       "name": "Gibbs-White",
       "club": "NFO",
       "position": 3,
-      "now_cost": 79,
-      "form": "6.2",
+      "now_cost": 80,
+      "form": "6.5",
       "total_points": 65,
       "minutes": 1170,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "14.0"
+      "selected_by_percent": "14.2"
     },
     "496": {
       "name": "Kinsky",
       "club": "TOT",
       "position": 1,
       "now_cost": 45,
-      "form": "4.2",
+      "form": "4.8",
       "total_points": 59,
       "minutes": 1260,
       "status": "a",
@@ -2935,7 +2935,7 @@
       "club": "NEW",
       "position": 1,
       "now_cost": 50,
-      "form": "3.8",
+      "form": "4.0",
       "total_points": 46,
       "minutes": 1260,
       "status": "a",
@@ -2947,8 +2947,8 @@
       "name": "Gonzalo",
       "club": "FUL",
       "position": 4,
-      "now_cost": 57,
-      "form": "1.0",
+      "now_cost": 56,
+      "form": "0.8",
       "total_points": 27,
       "minutes": 910,
       "status": "a",
@@ -2987,7 +2987,7 @@
       "club": "HUL",
       "position": 2,
       "now_cost": 41,
-      "form": "4.4",
+      "form": "4.8",
       "total_points": 53,
       "minutes": 879,
       "status": "a",
@@ -3019,7 +3019,7 @@
       "status": "s",
       "chance_of_playing_next_round": 0,
       "news": "Suspended until 19 Dec",
-      "selected_by_percent": "3.6"
+      "selected_by_percent": "3.4"
     }
   }
 }
