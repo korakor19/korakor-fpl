@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:38:12.203574+00:00",
+  "updated_at": "2026-12-18T10:37:58.953536+00:00",
   "data_note": "Squads/picks reflect the latest finished gameweek only. Unconfirmed pre-deadline transfers, free transfers, bank balance and chip selection are not available here.",
   "completed_gameweek": 15,
   "next_gameweek": {
@@ -64,7 +64,7 @@
     "KoraKor FC": {
       "team_id": 5556298,
       "overall_points": 904,
-      "overall_rank": 806110,
+      "overall_rank": 806116,
       "last_finished_week_picks": [
         {
           "id": 109,
@@ -387,7 +387,7 @@
     "kermitspor": {
       "team_id": 1713117,
       "overall_points": 901,
-      "overall_rank": 865156,
+      "overall_rank": 865162,
       "last_finished_week_picks": [
         {
           "id": 109,
@@ -705,7 +705,7 @@
     "Al Habibi FC": {
       "team_id": 5478165,
       "overall_points": 883,
-      "overall_rank": 1336876,
+      "overall_rank": 1336880,
       "last_finished_week_picks": [
         {
           "id": 1,
@@ -1017,7 +1017,7 @@
     "Munich JK": {
       "team_id": 6240087,
       "overall_points": 804,
-      "overall_rank": 4437782,
+      "overall_rank": 4437779,
       "last_finished_week_picks": [
         {
           "id": 567,
@@ -1329,7 +1329,7 @@
     "titalyano": {
       "team_id": 8868593,
       "overall_points": 832,
-      "overall_rank": 3192518,
+      "overall_rank": 3192519,
       "last_finished_week_picks": [
         {
           "id": 496,
@@ -1652,7 +1652,7 @@
     "SV Cheesebaden": {
       "team_id": 5870944,
       "overall_points": 777,
-      "overall_rank": 5608679,
+      "overall_rank": 5608672,
       "last_finished_week_picks": [
         {
           "id": 572,
@@ -2140,7 +2140,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "29.8"
+      "selected_by_percent": "29.9"
     },
     "8": {
       "name": "Calafiori",
@@ -2179,7 +2179,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "16.7"
+      "selected_by_percent": "17.4"
     },
     "31": {
       "name": "Konsa",
@@ -2192,7 +2192,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "18.4"
+      "selected_by_percent": "18.1"
     },
     "40": {
       "name": "Rogers",
@@ -2205,7 +2205,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "41.2"
+      "selected_by_percent": "41.3"
     },
     "45": {
       "name": "McGinn",
@@ -2231,7 +2231,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "8.6"
+      "selected_by_percent": "8.5"
     },
     "60": {
       "name": "Hill",
@@ -2244,7 +2244,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "11.4"
+      "selected_by_percent": "11.9"
     },
     "68": {
       "name": "Tavernier",
@@ -2257,7 +2257,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "37.0"
+      "selected_by_percent": "37.2"
     },
     "79": {
       "name": "Evanilson",
@@ -2270,7 +2270,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "31.5"
+      "selected_by_percent": "31.9"
     },
     "86": {
       "name": "Lewis-Potter",
@@ -2283,7 +2283,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "3.4"
+      "selected_by_percent": "3.5"
     },
     "87": {
       "name": "Ajer",
@@ -2296,7 +2296,7 @@
       "status": "d",
       "chance_of_playing_next_round": 75,
       "news": "Illness - 75% chance of playing",
-      "selected_by_percent": "5.9"
+      "selected_by_percent": "5.8"
     },
     "88": {
       "name": "Kayode",
@@ -2309,7 +2309,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "6.8"
+      "selected_by_percent": "6.9"
     },
     "94": {
       "name": "Schade",
@@ -2322,7 +2322,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "7.3"
+      "selected_by_percent": "7.2"
     },
     "106": {
       "name": "Thiago",
@@ -2335,7 +2335,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "7.4"
+      "selected_by_percent": "7.5"
     },
     "109": {
       "name": "Verbruggen",
@@ -2348,7 +2348,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "27.7"
+      "selected_by_percent": "27.8"
     },
     "112": {
       "name": "Van Hecke",
@@ -2361,7 +2361,7 @@
       "status": "d",
       "chance_of_playing_next_round": 75,
       "news": "Illness - 75% chance of playing",
-      "selected_by_percent": "22.7"
+      "selected_by_percent": "22.0"
     },
     "115": {
       "name": "De Cuyper",
@@ -2374,7 +2374,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "53.5"
+      "selected_by_percent": "53.7"
     },
     "124": {
       "name": "Groß",
@@ -2387,7 +2387,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "48.7"
+      "selected_by_percent": "49.0"
     },
     "138": {
       "name": "Kostoulas",
@@ -2423,9 +2423,9 @@
       "form": "0.0",
       "total_points": 47,
       "minutes": 521,
-      "status": "i",
-      "chance_of_playing_next_round": 0,
-      "news": "Thigh injury - Unknown return date",
+      "status": "d",
+      "chance_of_playing_next_round": 75,
+      "news": "Thigh injury - 75% chance of playing",
       "selected_by_percent": "22.4"
     },
     "166": {
@@ -2439,7 +2439,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "31.6"
+      "selected_by_percent": "31.5"
     },
     "204": {
       "name": "Mitchell",
@@ -2452,7 +2452,7 @@
       "status": "d",
       "chance_of_playing_next_round": 75,
       "news": "Knee injury - 75% chance of playing",
-      "selected_by_percent": "3.0"
+      "selected_by_percent": "2.9"
     },
     "212": {
       "name": "Hughes",
@@ -2504,7 +2504,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "8.5"
+      "selected_by_percent": "8.4"
     },
     "277": {
       "name": "Egan",
@@ -2530,7 +2530,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "7.4"
+      "selected_by_percent": "7.3"
     },
     "316": {
       "name": "Emersonn",
@@ -2556,7 +2556,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "11.9"
+      "selected_by_percent": "12.0"
     },
     "334": {
       "name": "Muharemović",
@@ -2569,7 +2569,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "13.4"
+      "selected_by_percent": "13.7"
     },
     "346": {
       "name": "Calvert-Lewin",
@@ -2579,10 +2579,10 @@
       "form": "6.6",
       "total_points": 72,
       "minutes": 1299,
-      "status": "a",
-      "chance_of_playing_next_round": 100,
-      "news": "",
-      "selected_by_percent": "27.0"
+      "status": "d",
+      "chance_of_playing_next_round": 75,
+      "news": "Knock - 75% chance of playing",
+      "selected_by_percent": "26.9"
     },
     "356": {
       "name": "Virgil",
@@ -2595,7 +2595,7 @@
       "status": "d",
       "chance_of_playing_next_round": 50,
       "news": "Knee injury - 50% chance of playing",
-      "selected_by_percent": "13.6"
+      "selected_by_percent": "13.4"
     },
     "366": {
       "name": "Wirtz",
@@ -2608,7 +2608,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "36.5"
+      "selected_by_percent": "36.6"
     },
     "367": {
       "name": "Gakpo",
@@ -2634,7 +2634,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "17.5"
+      "selected_by_percent": "17.4"
     },
     "379": {
       "name": "Isak",
@@ -2647,7 +2647,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "26.3"
+      "selected_by_percent": "26.0"
     },
     "387": {
       "name": "O'Reilly",
@@ -2686,7 +2686,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "17.5"
+      "selected_by_percent": "17.6"
     },
     "398": {
       "name": "Foden",
@@ -2712,7 +2712,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "19.1"
+      "selected_by_percent": "19.0"
     },
     "401": {
       "name": "Marmoush",
@@ -2738,7 +2738,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "78.1"
+      "selected_by_percent": "78.2"
     },
     "423": {
       "name": "Shaw",
@@ -2764,7 +2764,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "20.6"
+      "selected_by_percent": "20.4"
     },
     "427": {
       "name": "Mbeumo",
@@ -2777,7 +2777,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "12.2"
+      "selected_by_percent": "12.1"
     },
     "428": {
       "name": "Cunha",
@@ -2790,7 +2790,7 @@
       "status": "d",
       "chance_of_playing_next_round": 75,
       "news": "Unspecified injury - 75% chance of playing",
-      "selected_by_percent": "6.1"
+      "selected_by_percent": "6.0"
     },
     "447": {
       "name": "Botman",
@@ -2842,7 +2842,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "24.0"
+      "selected_by_percent": "23.8"
     },
     "454": {
       "name": "Elanga",
@@ -2881,7 +2881,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "16.1"
+      "selected_by_percent": "16.0"
     },
     "496": {
       "name": "Kinsky",
@@ -2894,7 +2894,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "17.1"
+      "selected_by_percent": "17.0"
     },
     "497": {
       "name": "Dubravka",
@@ -2920,7 +2920,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "6.5"
+      "selected_by_percent": "6.7"
     },
     "567": {
       "name": "Horníček",
@@ -2946,7 +2946,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "2.2"
+      "selected_by_percent": "2.1"
     },
     "572": {
       "name": "Tzolakis",
