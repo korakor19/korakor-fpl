@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:05:01.497712+00:00",
+  "updated_at": "2026-12-24T17:05:15.793641+00:00",
   "data_note": "Squads/picks reflect the latest finished gameweek only. Unconfirmed pre-deadline transfers, free transfers, bank balance and chip selection are not available here.",
   "completed_gameweek": 16,
   "next_gameweek": {
@@ -64,7 +64,7 @@
     "KoraKor FC": {
       "team_id": 5556298,
       "overall_points": 1019,
-      "overall_rank": 353017,
+      "overall_rank": 353016,
       "last_finished_week_picks": [
         {
           "id": 109,
@@ -392,7 +392,7 @@
     "kermitspor": {
       "team_id": 1713117,
       "overall_points": 983,
-      "overall_rank": 927276,
+      "overall_rank": 927274,
       "last_finished_week_picks": [
         {
           "id": 109,
@@ -1028,7 +1028,7 @@
     "Munich JK": {
       "team_id": 6240087,
       "overall_points": 878,
-      "overall_rank": 4367162,
+      "overall_rank": 4367158,
       "last_finished_week_picks": [
         {
           "id": 1,
@@ -1340,7 +1340,7 @@
     "titalyano": {
       "team_id": 8868593,
       "overall_points": 914,
-      "overall_rank": 2994363,
+      "overall_rank": 2994361,
       "last_finished_week_picks": [
         {
           "id": 496,
@@ -1663,7 +1663,7 @@
     "SV Cheesebaden": {
       "team_id": 5870944,
       "overall_points": 888,
-      "overall_rank": 3998853,
+      "overall_rank": 3998850,
       "last_finished_week_picks": [
         {
           "id": 250,
@@ -2156,7 +2156,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "30.8"
+      "selected_by_percent": "31.0"
     },
     "8": {
       "name": "Calafiori",
@@ -2169,7 +2169,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "38.3"
+      "selected_by_percent": "38.0"
     },
     "12": {
       "name": "Saka",
@@ -2195,7 +2195,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "19.9"
+      "selected_by_percent": "20.0"
     },
     "31": {
       "name": "Konsa",
@@ -2208,7 +2208,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "16.5"
+      "selected_by_percent": "16.4"
     },
     "40": {
       "name": "Rogers",
@@ -2221,7 +2221,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "42.2"
+      "selected_by_percent": "42.3"
     },
     "45": {
       "name": "McGinn",
@@ -2247,7 +2247,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "8.6"
+      "selected_by_percent": "8.7"
     },
     "60": {
       "name": "Hill",
@@ -2273,7 +2273,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "34.7"
+      "selected_by_percent": "34.0"
     },
     "79": {
       "name": "Evanilson",
@@ -2286,14 +2286,14 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "29.6"
+      "selected_by_percent": "28.9"
     },
     "86": {
       "name": "Lewis-Potter",
       "club": "BRE",
       "position": 3,
       "now_cost": 57,
-      "form": "5.7",
+      "form": "3.6",
       "total_points": 73,
       "minutes": 1217,
       "status": "a",
@@ -2306,20 +2306,20 @@
       "club": "BRE",
       "position": 2,
       "now_cost": 47,
-      "form": "4.3",
+      "form": "4.0",
       "total_points": 68,
       "minutes": 1350,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "6.6"
+      "selected_by_percent": "6.7"
     },
     "88": {
       "name": "Kayode",
       "club": "BRE",
       "position": 2,
       "now_cost": 45,
-      "form": "4.2",
+      "form": "3.8",
       "total_points": 59,
       "minutes": 1281,
       "status": "a",
@@ -2332,26 +2332,26 @@
       "club": "BRE",
       "position": 3,
       "now_cost": 58,
-      "form": "1.8",
+      "form": "2.0",
       "total_points": 57,
       "minutes": 1007,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "6.5"
+      "selected_by_percent": "6.4"
     },
     "106": {
       "name": "Thiago",
       "club": "BRE",
       "position": 4,
       "now_cost": 79,
-      "form": "2.7",
+      "form": "3.2",
       "total_points": 46,
       "minutes": 1084,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "9.7"
+      "selected_by_percent": "10.2"
     },
     "109": {
       "name": "Verbruggen",
@@ -2364,7 +2364,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "28.6"
+      "selected_by_percent": "28.7"
     },
     "112": {
       "name": "Van Hecke",
@@ -2377,7 +2377,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "20.0"
+      "selected_by_percent": "19.8"
     },
     "115": {
       "name": "De Cuyper",
@@ -2390,7 +2390,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "55.1"
+      "selected_by_percent": "55.2"
     },
     "124": {
       "name": "Groß",
@@ -2442,7 +2442,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "24.7"
+      "selected_by_percent": "25.4"
     },
     "166": {
       "name": "N.Jackson",
@@ -2455,7 +2455,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "30.4"
+      "selected_by_percent": "30.1"
     },
     "204": {
       "name": "Mitchell",
@@ -2466,8 +2466,8 @@
       "total_points": 36,
       "minutes": 1098,
       "status": "d",
-      "chance_of_playing_next_round": 25,
-      "news": "Knee injury - 25% chance of playing",
+      "chance_of_playing_next_round": 50,
+      "news": "Knee injury - 50% chance of playing",
       "selected_by_percent": "2.6"
     },
     "212": {
@@ -2488,7 +2488,7 @@
       "club": "EVE",
       "position": 2,
       "now_cost": 61,
-      "form": "0.3",
+      "form": "1.2",
       "total_points": 58,
       "minutes": 1119,
       "status": "a",
@@ -2546,7 +2546,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "6.6"
+      "selected_by_percent": "6.5"
     },
     "316": {
       "name": "Emersonn",
@@ -2598,7 +2598,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "15.4"
+      "selected_by_percent": "15.5"
     },
     "346": {
       "name": "Calvert-Lewin",
@@ -2611,7 +2611,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "29.0"
+      "selected_by_percent": "29.3"
     },
     "356": {
       "name": "Virgil",
@@ -2624,7 +2624,7 @@
       "status": "d",
       "chance_of_playing_next_round": 25,
       "news": "Knee injury - 25% chance of playing",
-      "selected_by_percent": "11.9"
+      "selected_by_percent": "11.8"
     },
     "366": {
       "name": "Wirtz",
@@ -2650,7 +2650,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "5.4"
+      "selected_by_percent": "5.5"
     },
     "368": {
       "name": "Szoboszlai",
@@ -2663,7 +2663,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "16.6"
+      "selected_by_percent": "16.5"
     },
     "379": {
       "name": "Isak",
@@ -2676,7 +2676,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "22.8"
+      "selected_by_percent": "22.5"
     },
     "387": {
       "name": "O'Reilly",
@@ -2689,7 +2689,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "7.4"
+      "selected_by_percent": "7.3"
     },
     "388": {
       "name": "Guéhi",
@@ -2741,7 +2741,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "18.0"
+      "selected_by_percent": "17.9"
     },
     "401": {
       "name": "Marmoush",
@@ -2793,7 +2793,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "20.4"
+      "selected_by_percent": "20.6"
     },
     "427": {
       "name": "Mbeumo",
@@ -2858,7 +2858,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "24.7"
+      "selected_by_percent": "24.8"
     },
     "454": {
       "name": "Elanga",
@@ -2897,7 +2897,7 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "15.0"
+      "selected_by_percent": "14.8"
     },
     "496": {
       "name": "Kinsky",
@@ -2910,7 +2910,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "16.5"
+      "selected_by_percent": "16.4"
     },
     "497": {
       "name": "Dubravka",
@@ -2923,7 +2923,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "12.9"
+      "selected_by_percent": "13.0"
     },
     "566": {
       "name": "Silva",
@@ -2988,7 +2988,7 @@
       "status": "s",
       "chance_of_playing_next_round": 0,
       "news": "Suspended until 30 Dec",
-      "selected_by_percent": "4.9"
+      "selected_by_percent": "4.8"
     },
     "586": {
       "name": "Mendy",
