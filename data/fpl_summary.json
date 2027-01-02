@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-01T17:58:32.818541+00:00",
+  "updated_at": "2027-01-02T16:48:19.602034+00:00",
   "data_note": "Squads/picks reflect the latest finished gameweek only. Unconfirmed pre-deadline transfers, free transfers, bank balance and chip selection are not available here.",
   "completed_gameweek": 18,
   "next_gameweek": {
-    "id": 19,
-    "deadline_time": "2027-01-01T18:30:00Z",
-    "name": "Gameweek 19"
+    "id": 20,
+    "deadline_time": "2027-01-05T18:00:00Z",
+    "name": "Gameweek 20"
   },
   "league": {
     "id": 1188591,
@@ -15,56 +15,56 @@
         "entry_name": "KoraKor FC",
         "player_name": "Koray Kocer",
         "rank": 1,
-        "total": 1169,
-        "event_total": 76
+        "total": 1209,
+        "event_total": 40
       },
       {
         "entry": 1713117,
         "entry_name": "kermitspor",
         "player_name": "Kerem Diramca",
         "rank": 2,
-        "total": 1152,
-        "event_total": 69
+        "total": 1198,
+        "event_total": 46
       },
       {
         "entry": 5478165,
         "entry_name": "Al Habibi FC",
         "player_name": "Emir Dervisbey",
         "rank": 3,
-        "total": 1114,
-        "event_total": 73
+        "total": 1180,
+        "event_total": 70
       },
       {
         "entry": 8868593,
         "entry_name": "titalyano",
         "player_name": "Ahmet Dereli",
         "rank": 4,
-        "total": 1032,
-        "event_total": 53
+        "total": 1080,
+        "event_total": 48
       },
       {
         "entry": 5870944,
         "entry_name": "SV Cheesebaden",
         "player_name": "omer demiray",
         "rank": 5,
-        "total": 1009,
-        "event_total": 54
+        "total": 1073,
+        "event_total": 64
       },
       {
         "entry": 6240087,
         "entry_name": "Munich JK",
         "player_name": "Sertan Taskin",
         "rank": 6,
-        "total": 995,
-        "event_total": 67
+        "total": 1053,
+        "event_total": 58
       }
     ]
   },
   "managers": {
     "KoraKor FC": {
       "team_id": 5556298,
-      "overall_points": 1169,
-      "overall_rank": 240771,
+      "overall_points": 1209,
+      "overall_rank": 395289,
       "last_finished_week_picks": [
         {
           "id": 1,
@@ -256,6 +256,33 @@
       ],
       "recent_transfers": [
         {
+          "element_in": 6,
+          "element_in_cost": 60,
+          "element_out": 112,
+          "element_out_cost": 50,
+          "entry": 5556298,
+          "event": 19,
+          "time": "2027-01-01T17:28:45.166673Z"
+        },
+        {
+          "element_in": 15,
+          "element_in_cost": 69,
+          "element_out": 95,
+          "element_out_cost": 64,
+          "entry": 5556298,
+          "event": 19,
+          "time": "2027-01-01T17:28:45.166443Z"
+        },
+        {
+          "element_in": 40,
+          "element_in_cost": 82,
+          "element_out": 154,
+          "element_out_cost": 95,
+          "entry": 5556298,
+          "event": 19,
+          "time": "2027-01-01T17:28:45.162921Z"
+        },
+        {
           "element_in": 259,
           "element_in_cost": 38,
           "element_out": 566,
@@ -317,51 +344,9 @@
           "entry": 5556298,
           "event": 18,
           "time": "2026-12-29T16:02:51.384383Z"
-        },
-        {
-          "element_in": 429,
-          "element_in_cost": 68,
-          "element_out": 124,
-          "element_out_cost": 59,
-          "entry": 5556298,
-          "event": 18,
-          "time": "2026-12-29T16:02:51.384282Z"
-        },
-        {
-          "element_in": 426,
-          "element_in_cost": 117,
-          "element_out": 366,
-          "element_out_cost": 78,
-          "entry": 5556298,
-          "event": 18,
-          "time": "2026-12-29T16:02:51.384177Z"
-        },
-        {
-          "element_in": 6,
-          "element_in_cost": 60,
-          "element_out": 112,
-          "element_out_cost": 50,
-          "entry": 5556298,
-          "event": 18,
-          "time": "2026-12-29T16:02:51.384067Z"
         }
       ],
       "recent_history": [
-        {
-          "event": 16,
-          "points": 115,
-          "total_points": 1019,
-          "rank": 52816,
-          "rank_sort": 54472,
-          "overall_rank": 353018,
-          "percentile_rank": 1,
-          "overall_rank_percentage": "3",
-          "bank": 4,
-          "value": 1048,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 12
-        },
         {
           "event": 17,
           "points": 74,
@@ -391,13 +376,28 @@
           "event_transfers": 0,
           "event_transfers_cost": 0,
           "points_on_bench": 6
+        },
+        {
+          "event": 19,
+          "points": 2,
+          "total_points": 1171,
+          "rank": 6211312,
+          "rank_sort": 6252184,
+          "overall_rank": 298758,
+          "percentile_rank": 55,
+          "overall_rank_percentage": "3",
+          "bank": 2,
+          "value": 1047,
+          "event_transfers": 3,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ]
     },
     "kermitspor": {
       "team_id": 1713117,
-      "overall_points": 1152,
-      "overall_rank": 394761,
+      "overall_points": 1198,
+      "overall_rank": 509890,
       "last_finished_week_picks": [
         {
           "id": 82,
@@ -584,6 +584,15 @@
       ],
       "recent_transfers": [
         {
+          "element_in": 6,
+          "element_in_cost": 60,
+          "element_out": 566,
+          "element_out_cost": 52,
+          "entry": 1713117,
+          "event": 19,
+          "time": "2027-01-01T10:14:06.234409Z"
+        },
+        {
           "element_in": 306,
           "element_in_cost": 38,
           "element_out": 586,
@@ -663,33 +672,9 @@
           "entry": 1713117,
           "event": 18,
           "time": "2026-12-29T12:27:08.234217Z"
-        },
-        {
-          "element_in": 82,
-          "element_in_cost": 50,
-          "element_out": 109,
-          "element_out_cost": 47,
-          "entry": 1713117,
-          "event": 18,
-          "time": "2026-12-29T12:27:08.234051Z"
         }
       ],
       "recent_history": [
-        {
-          "event": 16,
-          "points": 82,
-          "total_points": 983,
-          "rank": 2737376,
-          "rank_sort": 2754172,
-          "overall_rank": 927279,
-          "percentile_rank": 25,
-          "overall_rank_percentage": "8",
-          "bank": 17,
-          "value": 1034,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 24
-        },
         {
           "event": 17,
           "points": 100,
@@ -719,13 +704,28 @@
           "event_transfers": 0,
           "event_transfers_cost": 0,
           "points_on_bench": 10
+        },
+        {
+          "event": 19,
+          "points": 0,
+          "total_points": 1152,
+          "rank": 10844686,
+          "rank_sort": 10914738,
+          "overall_rank": 493249,
+          "percentile_rank": 95,
+          "overall_rank_percentage": "4",
+          "bank": 16,
+          "value": 1044,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ]
     },
     "Al Habibi FC": {
       "team_id": 5478165,
-      "overall_points": 1114,
-      "overall_rank": 967651,
+      "overall_points": 1180,
+      "overall_rank": 758062,
       "last_finished_week_picks": [
         {
           "id": 28,
@@ -908,9 +908,32 @@
           "name": "freehit",
           "time": "2026-12-28T08:25:01.979785Z",
           "event": 18
+        },
+        {
+          "name": "3xc",
+          "time": "2026-12-30T22:44:33.124389Z",
+          "event": 19
         }
       ],
       "recent_transfers": [
+        {
+          "element_in": 165,
+          "element_in_cost": 77,
+          "element_out": 166,
+          "element_out_cost": 70,
+          "entry": 5478165,
+          "event": 19,
+          "time": "2026-12-30T22:44:11.851690Z"
+        },
+        {
+          "element_in": 453,
+          "element_in_cost": 67,
+          "element_out": 427,
+          "element_out_cost": 75,
+          "entry": 5478165,
+          "event": 19,
+          "time": "2026-12-30T22:44:11.848067Z"
+        },
         {
           "element_in": 497,
           "element_in_cost": 38,
@@ -982,42 +1005,9 @@
           "entry": 5478165,
           "event": 18,
           "time": "2026-12-28T08:25:08.231843Z"
-        },
-        {
-          "element_in": 156,
-          "element_in_cost": 66,
-          "element_out": 68,
-          "element_out_cost": 66,
-          "entry": 5478165,
-          "event": 17,
-          "time": "2026-12-21T23:44:15.943613Z"
-        },
-        {
-          "element_in": 332,
-          "element_in_cost": 46,
-          "element_out": 259,
-          "element_out_cost": 38,
-          "entry": 5478165,
-          "event": 16,
-          "time": "2026-12-15T04:10:38.495779Z"
         }
       ],
       "recent_history": [
-        {
-          "event": 16,
-          "points": 80,
-          "total_points": 963,
-          "rank": 3126563,
-          "rank_sort": 3178010,
-          "overall_rank": 1424020,
-          "percentile_rank": 30,
-          "overall_rank_percentage": "12",
-          "bank": 0,
-          "value": 1037,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 17
-        },
         {
           "event": 17,
           "points": 78,
@@ -1047,13 +1037,28 @@
           "event_transfers": 0,
           "event_transfers_cost": 0,
           "points_on_bench": 7
+        },
+        {
+          "event": 19,
+          "points": 4,
+          "total_points": 1114,
+          "rank": 4349140,
+          "rank_sort": 4405292,
+          "overall_rank": 1122971,
+          "percentile_rank": 40,
+          "overall_rank_percentage": "10",
+          "bank": 1,
+          "value": 1046,
+          "event_transfers": 2,
+          "event_transfers_cost": 4,
+          "points_on_bench": 2
         }
       ]
     },
     "Munich JK": {
       "team_id": 6240087,
-      "overall_points": 995,
-      "overall_rank": 4439194,
+      "overall_points": 1053,
+      "overall_rank": 3954758,
       "last_finished_week_picks": [
         {
           "id": 1,
@@ -1316,21 +1321,6 @@
       ],
       "recent_history": [
         {
-          "event": 16,
-          "points": 74,
-          "total_points": 878,
-          "rank": 4530167,
-          "rank_sort": 4559906,
-          "overall_rank": 4367177,
-          "percentile_rank": 40,
-          "overall_rank_percentage": "38",
-          "bank": 43,
-          "value": 997,
-          "event_transfers": 1,
-          "event_transfers_cost": 0,
-          "points_on_bench": 11
-        },
-        {
           "event": 17,
           "points": 50,
           "total_points": 928,
@@ -1359,13 +1349,28 @@
           "event_transfers": 0,
           "event_transfers_cost": 0,
           "points_on_bench": 29
+        },
+        {
+          "event": 19,
+          "points": 4,
+          "total_points": 999,
+          "rank": 3788711,
+          "rank_sort": 4002400,
+          "overall_rank": 4493518,
+          "percentile_rank": 35,
+          "overall_rank_percentage": "39",
+          "bank": 43,
+          "value": 1002,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ]
     },
     "titalyano": {
       "team_id": 8868593,
-      "overall_points": 1032,
-      "overall_rank": 3184616,
+      "overall_points": 1080,
+      "overall_rank": 3123522,
       "last_finished_week_picks": [
         {
           "id": 1,
@@ -1552,6 +1557,15 @@
       ],
       "recent_transfers": [
         {
+          "element_in": 429,
+          "element_in_cost": 69,
+          "element_out": 428,
+          "element_out_cost": 76,
+          "entry": 8868593,
+          "event": 19,
+          "time": "2027-01-01T09:25:16.698906Z"
+        },
+        {
           "element_in": 391,
           "element_in_cost": 55,
           "element_out": 8,
@@ -1631,33 +1645,9 @@
           "entry": 8868593,
           "event": 11,
           "time": "2026-11-20T16:11:39.180022Z"
-        },
-        {
-          "element_in": 79,
-          "element_in_cost": 65,
-          "element_out": 346,
-          "element_out_cost": 60,
-          "entry": 8868593,
-          "event": 11,
-          "time": "2026-11-20T16:11:39.179920Z"
         }
       ],
       "recent_history": [
-        {
-          "event": 16,
-          "points": 82,
-          "total_points": 914,
-          "rank": 2737376,
-          "rank_sort": 2818308,
-          "overall_rank": 2994367,
-          "percentile_rank": 25,
-          "overall_rank_percentage": "26",
-          "bank": 14,
-          "value": 1026,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 11
-        },
         {
           "event": 17,
           "points": 65,
@@ -1687,13 +1677,28 @@
           "event_transfers": 1,
           "event_transfers_cost": 0,
           "points_on_bench": 4
+        },
+        {
+          "event": 19,
+          "points": 0,
+          "total_points": 1032,
+          "rank": 10844686,
+          "rank_sort": 11106593,
+          "overall_rank": 3397247,
+          "percentile_rank": 95,
+          "overall_rank_percentage": "30",
+          "bank": 8,
+          "value": 1017,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ]
     },
     "SV Cheesebaden": {
       "team_id": 5870944,
-      "overall_points": 1009,
-      "overall_rank": 3975192,
+      "overall_points": 1073,
+      "overall_rank": 3348884,
       "last_finished_week_picks": [
         {
           "id": 572,
@@ -1876,116 +1881,106 @@
           "name": "3xc",
           "time": "2026-12-18T21:56:27.768049Z",
           "event": 16
+        },
+        {
+          "name": "freehit",
+          "time": "2026-12-31T06:57:15.735898Z",
+          "event": 19
         }
       ],
       "recent_transfers": [
         {
-          "element_in": 346,
-          "element_in_cost": 65,
-          "element_out": 79,
-          "element_out_cost": 67,
+          "element_in": 534,
+          "element_in_cost": 42,
+          "element_out": 113,
+          "element_out_cost": 43,
           "entry": 5870944,
-          "event": 17,
-          "time": "2026-12-22T14:54:30.804822Z"
+          "event": 19,
+          "time": "2027-01-01T16:53:53.391274Z"
         },
         {
-          "element_in": 124,
-          "element_in_cost": 63,
-          "element_out": 453,
-          "element_out_cost": 63,
+          "element_in": 332,
+          "element_in_cost": 46,
+          "element_out": 88,
+          "element_out_cost": 45,
           "entry": 5870944,
-          "event": 16,
-          "time": "2026-12-15T10:10:38.612711Z"
+          "event": 19,
+          "time": "2027-01-01T16:53:53.391128Z"
         },
         {
-          "element_in": 88,
-          "element_in_cost": 45,
-          "element_out": 60,
-          "element_out_cost": 58,
+          "element_in": 4,
+          "element_in_cost": 84,
+          "element_out": 6,
+          "element_out_cost": 60,
           "entry": 5870944,
-          "event": 15,
-          "time": "2026-12-12T11:25:21.489914Z"
+          "event": 19,
+          "time": "2027-01-01T14:56:34.184515Z"
         },
         {
-          "element_in": 426,
-          "element_in_cost": 116,
-          "element_out": 154,
-          "element_out_cost": 95,
+          "element_in": 113,
+          "element_in_cost": 43,
+          "element_out": 334,
+          "element_out_cost": 55,
           "entry": 5870944,
-          "event": 15,
-          "time": "2026-12-12T11:25:21.487290Z"
+          "event": 19,
+          "time": "2027-01-01T14:56:34.184374Z"
         },
         {
-          "element_in": 60,
-          "element_in_cost": 58,
-          "element_out": 31,
-          "element_out_cost": 47,
+          "element_in": 6,
+          "element_in_cost": 60,
+          "element_out": 391,
+          "element_out_cost": 55,
           "entry": 5870944,
-          "event": 14,
-          "time": "2026-12-03T21:07:23.842524Z"
+          "event": 19,
+          "time": "2027-01-01T14:53:02.597944Z"
         },
         {
-          "element_in": 453,
-          "element_in_cost": 62,
-          "element_out": 399,
-          "element_out_cost": 76,
+          "element_in": 15,
+          "element_in_cost": 69,
+          "element_out": 429,
+          "element_out_cost": 69,
           "entry": 5870944,
-          "event": 14,
-          "time": "2026-12-03T06:38:56.804020Z"
+          "event": 19,
+          "time": "2027-01-01T11:55:55.425792Z"
         },
         {
-          "element_in": 366,
-          "element_in_cost": 76,
-          "element_out": 627,
-          "element_out_cost": 80,
+          "element_in": 212,
+          "element_in_cost": 41,
+          "element_out": 183,
+          "element_out_cost": 50,
           "entry": 5870944,
-          "event": 13,
-          "time": "2026-11-29T19:22:41.182147Z"
+          "event": 19,
+          "time": "2027-01-01T11:52:19.349557Z"
         },
         {
-          "element_in": 112,
+          "element_in": 10,
           "element_in_cost": 52,
-          "element_out": 387,
-          "element_out_cost": 62,
+          "element_out": 6,
+          "element_out_cost": 60,
           "entry": 5870944,
-          "event": 12,
-          "time": "2026-11-23T20:44:00.392430Z"
+          "event": 19,
+          "time": "2027-01-01T11:52:19.349305Z"
         },
         {
-          "element_in": 79,
-          "element_in_cost": 66,
-          "element_out": 138,
-          "element_out_cost": 57,
+          "element_in": 391,
+          "element_in_cost": 55,
+          "element_out": 8,
+          "element_out_cost": 54,
           "entry": 5870944,
-          "event": 12,
-          "time": "2026-11-23T20:44:00.388765Z"
+          "event": 19,
+          "time": "2026-12-31T07:09:43.966529Z"
         },
         {
-          "element_in": 45,
-          "element_in_cost": 54,
-          "element_out": 286,
-          "element_out_cost": 52,
+          "element_in": 6,
+          "element_in_cost": 60,
+          "element_out": 112,
+          "element_out_cost": 51,
           "entry": 5870944,
-          "event": 11,
-          "time": "2026-11-17T11:52:29.239290Z"
+          "event": 19,
+          "time": "2026-12-31T07:09:43.966339Z"
         }
       ],
       "recent_history": [
-        {
-          "event": 16,
-          "points": 111,
-          "total_points": 888,
-          "rank": 108628,
-          "rank_sort": 113005,
-          "overall_rank": 3998865,
-          "percentile_rank": 1,
-          "overall_rank_percentage": "35",
-          "bank": 0,
-          "value": 1026,
-          "event_transfers": 1,
-          "event_transfers_cost": 0,
-          "points_on_bench": 5
-        },
         {
           "event": 17,
           "points": 67,
@@ -2015,81 +2010,26 @@
           "event_transfers": 0,
           "event_transfers_cost": 0,
           "points_on_bench": 18
+        },
+        {
+          "event": 19,
+          "points": 2,
+          "total_points": 1011,
+          "rank": 4756148,
+          "rank_sort": 5270866,
+          "overall_rank": 4108032,
+          "percentile_rank": 45,
+          "overall_rank_percentage": "36",
+          "bank": 2,
+          "value": 1030,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ]
     }
   },
   "upcoming_fixtures": [
-    {
-      "gameweek": 19,
-      "home": "LEE",
-      "away": "EVE",
-      "kickoff_time": "2027-01-01T20:00:00Z",
-      "finished": false
-    },
-    {
-      "gameweek": 19,
-      "home": "BHA",
-      "away": "MUN",
-      "kickoff_time": "2027-01-02T12:30:00Z",
-      "finished": false
-    },
-    {
-      "gameweek": 19,
-      "home": "ARS",
-      "away": "IPS",
-      "kickoff_time": "2027-01-02T15:00:00Z",
-      "finished": false
-    },
-    {
-      "gameweek": 19,
-      "home": "BRE",
-      "away": "CRY",
-      "kickoff_time": "2027-01-02T15:00:00Z",
-      "finished": false
-    },
-    {
-      "gameweek": 19,
-      "home": "LIV",
-      "away": "COV",
-      "kickoff_time": "2027-01-02T15:00:00Z",
-      "finished": false
-    },
-    {
-      "gameweek": 19,
-      "home": "NFO",
-      "away": "FUL",
-      "kickoff_time": "2027-01-02T15:00:00Z",
-      "finished": false
-    },
-    {
-      "gameweek": 19,
-      "home": "SUN",
-      "away": "HUL",
-      "kickoff_time": "2027-01-02T15:00:00Z",
-      "finished": false
-    },
-    {
-      "gameweek": 19,
-      "home": "BOU",
-      "away": "AVL",
-      "kickoff_time": "2027-01-02T17:30:00Z",
-      "finished": false
-    },
-    {
-      "gameweek": 19,
-      "home": "CHE",
-      "away": "NEW",
-      "kickoff_time": "2027-01-03T14:00:00Z",
-      "finished": false
-    },
-    {
-      "gameweek": 19,
-      "home": "MCI",
-      "away": "TOT",
-      "kickoff_time": "2027-01-03T16:30:00Z",
-      "finished": false
-    },
     {
       "gameweek": 20,
       "home": "ARS",
@@ -2159,6 +2099,76 @@
       "away": "NEW",
       "kickoff_time": "2027-01-07T20:00:00Z",
       "finished": false
+    },
+    {
+      "gameweek": 21,
+      "home": "COV",
+      "away": "EVE",
+      "kickoff_time": "2027-01-16T12:30:00Z",
+      "finished": false
+    },
+    {
+      "gameweek": 21,
+      "home": "CHE",
+      "away": "SUN",
+      "kickoff_time": "2027-01-16T15:00:00Z",
+      "finished": false
+    },
+    {
+      "gameweek": 21,
+      "home": "HUL",
+      "away": "ARS",
+      "kickoff_time": "2027-01-16T15:00:00Z",
+      "finished": false
+    },
+    {
+      "gameweek": 21,
+      "home": "LIV",
+      "away": "CRY",
+      "kickoff_time": "2027-01-16T15:00:00Z",
+      "finished": false
+    },
+    {
+      "gameweek": 21,
+      "home": "MCI",
+      "away": "NFO",
+      "kickoff_time": "2027-01-16T15:00:00Z",
+      "finished": false
+    },
+    {
+      "gameweek": 21,
+      "home": "NEW",
+      "away": "FUL",
+      "kickoff_time": "2027-01-16T15:00:00Z",
+      "finished": false
+    },
+    {
+      "gameweek": 21,
+      "home": "AVL",
+      "away": "MUN",
+      "kickoff_time": "2027-01-16T17:30:00Z",
+      "finished": false
+    },
+    {
+      "gameweek": 21,
+      "home": "BOU",
+      "away": "IPS",
+      "kickoff_time": "2027-01-17T14:00:00Z",
+      "finished": false
+    },
+    {
+      "gameweek": 21,
+      "home": "TOT",
+      "away": "LEE",
+      "kickoff_time": "2027-01-17T16:30:00Z",
+      "finished": false
+    },
+    {
+      "gameweek": 21,
+      "home": "BRE",
+      "away": "BHA",
+      "kickoff_time": "2027-01-18T20:00:00Z",
+      "finished": false
     }
   ],
   "players": {
@@ -2167,72 +2177,85 @@
       "club": "ARS",
       "position": 1,
       "now_cost": 62,
-      "form": "2.2",
-      "total_points": 76,
-      "minutes": 1599,
+      "form": "3.3",
+      "total_points": 85,
+      "minutes": 1685,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "43.1"
+      "selected_by_percent": "42.5"
     },
     "4": {
       "name": "Gabriel",
       "club": "ARS",
       "position": 2,
       "now_cost": 84,
-      "form": "3.5",
-      "total_points": 89,
-      "minutes": 1620,
+      "form": "4.2",
+      "total_points": 95,
+      "minutes": 1706,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "31.9"
+      "selected_by_percent": "31.0"
     },
     "6": {
       "name": "Saliba",
       "club": "ARS",
       "position": 2,
       "now_cost": 60,
-      "form": "1.8",
+      "form": "1.3",
       "total_points": 11,
       "minutes": 360,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "2.7"
+      "selected_by_percent": "2.5"
     },
     "8": {
       "name": "Calafiori",
       "club": "ARS",
       "position": 2,
       "now_cost": 54,
-      "form": "1.2",
-      "total_points": 65,
-      "minutes": 1088,
+      "form": "2.2",
+      "total_points": 71,
+      "minutes": 1174,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "30.5"
+      "selected_by_percent": "30.9"
+    },
+    "10": {
+      "name": "White",
+      "club": "ARS",
+      "position": 2,
+      "now_cost": 52,
+      "form": "2.8",
+      "total_points": 67,
+      "minutes": 897,
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "news": "",
+      "selected_by_percent": "4.2"
     },
     "15": {
       "name": "Ødegaard",
       "club": "ARS",
       "position": 3,
       "now_cost": 69,
-      "form": "5.2",
-      "total_points": 87,
-      "minutes": 1473,
+      "form": "7.5",
+      "total_points": 103,
+      "minutes": 1559,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "23.6"
+      "selected_by_percent": "22.9"
     },
     "28": {
       "name": "Martinez",
       "club": "CHE",
       "position": 1,
       "now_cost": 49,
-      "form": "3.2",
+      "form": "2.8",
       "total_points": 42,
       "minutes": 1244,
       "status": "a",
@@ -2245,39 +2268,39 @@
       "club": "ARS",
       "position": 2,
       "now_cost": 44,
-      "form": "0.8",
-      "total_points": 64,
-      "minutes": 1092,
+      "form": "1.8",
+      "total_points": 70,
+      "minutes": 1178,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "13.2"
+      "selected_by_percent": "13.5"
     },
     "40": {
       "name": "Rogers",
       "club": "CHE",
       "position": 3,
       "now_cost": 82,
-      "form": "6.3",
+      "form": "6.0",
       "total_points": 97,
       "minutes": 1600,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "45.2"
+      "selected_by_percent": "45.6"
     },
     "45": {
       "name": "McGinn",
       "club": "AVL",
       "position": 3,
       "now_cost": 53,
-      "form": "4.8",
+      "form": "4.5",
       "total_points": 75,
       "minutes": 1421,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "3.0"
+      "selected_by_percent": "3.1"
     },
     "51": {
       "name": "George Hemmings",
@@ -2290,81 +2313,55 @@
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "0.7"
+      "selected_by_percent": "0.6"
     },
     "53": {
       "name": "Manzambi",
       "club": "AVL",
       "position": 3,
       "now_cost": 64,
-      "form": "6.2",
+      "form": "5.8",
       "total_points": 87,
       "minutes": 1041,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "13.2"
-    },
-    "60": {
-      "name": "Hill",
-      "club": "BOU",
-      "position": 2,
-      "now_cost": 60,
-      "form": "4.3",
-      "total_points": 86,
-      "minutes": 1574,
-      "status": "d",
-      "chance_of_playing_next_round": 75,
-      "news": "Head injury - 75% chance of playing",
-      "selected_by_percent": "9.9"
-    },
-    "68": {
-      "name": "Tavernier",
-      "club": "BOU",
-      "position": 3,
-      "now_cost": 66,
-      "form": "1.8",
-      "total_points": 87,
-      "minutes": 1391,
-      "status": "a",
-      "chance_of_playing_next_round": null,
-      "news": "",
-      "selected_by_percent": "20.7"
+      "selected_by_percent": "13.7"
     },
     "79": {
       "name": "Evanilson",
       "club": "BOU",
       "position": 4,
-      "now_cost": 65,
-      "form": "1.8",
+      "now_cost": 64,
+      "form": "1.5",
       "total_points": 85,
       "minutes": 1417,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "15.5"
+      "selected_by_percent": "15.7"
     },
     "82": {
       "name": "Kelleher",
       "club": "BRE",
       "position": 1,
       "now_cost": 50,
-      "form": "3.0",
-      "total_points": 66,
-      "minutes": 1470,
+      "form": "2.8",
+      "total_points": 68,
+      "minutes": 1556,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "5.9"
+      "selected_by_percent": "5.8"
     },
     "86": {
       "name": "Lewis-Potter",
       "club": "BRE",
       "position": 3,
       "now_cost": 57,
-      "form": "3.3",
-      "total_points": 78,
-      "minutes": 1369,
+      "form": "3.8",
+      "total_points": 83,
+      "minutes": 1455,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
@@ -2375,9 +2372,9 @@
       "club": "BRE",
       "position": 2,
       "now_cost": 48,
-      "form": "2.5",
-      "total_points": 77,
-      "minutes": 1530,
+      "form": "2.3",
+      "total_points": 78,
+      "minutes": 1616,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
@@ -2388,9 +2385,9 @@
       "club": "BRE",
       "position": 2,
       "now_cost": 46,
-      "form": "2.8",
+      "form": "2.5",
       "total_points": 66,
-      "minutes": 1461,
+      "minutes": 1516,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
@@ -2401,91 +2398,104 @@
       "club": "BRE",
       "position": 3,
       "now_cost": 64,
-      "form": "4.5",
-      "total_points": 70,
-      "minutes": 968,
+      "form": "3.5",
+      "total_points": 74,
+      "minutes": 1023,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "4.9"
+      "selected_by_percent": "5.1"
     },
     "106": {
       "name": "Thiago",
       "club": "BRE",
       "position": 4,
       "now_cost": 80,
-      "form": "5.5",
-      "total_points": 63,
-      "minutes": 1264,
+      "form": "8.2",
+      "total_points": 79,
+      "minutes": 1350,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "14.1"
+      "selected_by_percent": "13.0"
     },
     "109": {
       "name": "Verbruggen",
       "club": "BHA",
       "position": 1,
       "now_cost": 50,
-      "form": "6.3",
-      "total_points": 99,
-      "minutes": 1620,
+      "form": "5.0",
+      "total_points": 101,
+      "minutes": 1710,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "28.5"
+      "selected_by_percent": "29.7"
     },
     "112": {
       "name": "Van Hecke",
       "club": "TOT",
       "position": 2,
       "now_cost": 51,
-      "form": "2.7",
+      "form": "2.3",
       "total_points": 86,
       "minutes": 1485,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "18.0"
+      "selected_by_percent": "19.0"
+    },
+    "113": {
+      "name": "F.Kadıoğlu",
+      "club": "BHA",
+      "position": 2,
+      "now_cost": 43,
+      "form": "4.3",
+      "total_points": 67,
+      "minutes": 1171,
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "news": "",
+      "selected_by_percent": "1.5"
     },
     "115": {
       "name": "De Cuyper",
       "club": "BHA",
       "position": 2,
       "now_cost": 59,
-      "form": "6.5",
-      "total_points": 117,
-      "minutes": 1461,
+      "form": "7.7",
+      "total_points": 129,
+      "minutes": 1551,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "56.7"
+      "selected_by_percent": "57.6"
     },
     "124": {
       "name": "Groß",
       "club": "BHA",
       "position": 3,
       "now_cost": 64,
-      "form": "5.3",
-      "total_points": 108,
-      "minutes": 1600,
+      "form": "6.0",
+      "total_points": 115,
+      "minutes": 1690,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "48.5"
+      "selected_by_percent": "49.5"
     },
     "127": {
       "name": "Gomez",
       "club": "BHA",
       "position": 3,
       "now_cost": 51,
-      "form": "6.3",
-      "total_points": 94,
-      "minutes": 1490,
+      "form": "7.3",
+      "total_points": 103,
+      "minutes": 1578,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "7.6"
+      "selected_by_percent": "7.7"
     },
     "138": {
       "name": "Kostoulas",
@@ -2493,86 +2503,99 @@
       "position": 4,
       "now_cost": 54,
       "form": "5.3",
-      "total_points": 80,
-      "minutes": 1145,
+      "total_points": 82,
+      "minutes": 1210,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "6.0"
+      "selected_by_percent": "5.9"
     },
     "154": {
       "name": "Palmer",
       "club": "CHE",
       "position": 3,
       "now_cost": 95,
-      "form": "4.0",
+      "form": "3.7",
       "total_points": 75,
       "minutes": 1517,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "15.5"
+      "selected_by_percent": "15.6"
     },
     "156": {
       "name": "Neto",
       "club": "CHE",
       "position": 3,
       "now_cost": 66,
-      "form": "4.5",
+      "form": "3.8",
       "total_points": 78,
       "minutes": 1379,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "5.1"
+      "selected_by_percent": "5.3"
     },
     "165": {
       "name": "João Pedro",
       "club": "CHE",
       "position": 4,
-      "now_cost": 78,
+      "now_cost": 79,
       "form": "3.8",
       "total_points": 70,
       "minutes": 624,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "41.3"
+      "selected_by_percent": "41.7"
     },
     "166": {
       "name": "N.Jackson",
       "club": "AVL",
       "position": 4,
       "now_cost": 70,
-      "form": "6.0",
+      "form": "5.7",
       "total_points": 94,
       "minutes": 1341,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "27.8"
+      "selected_by_percent": "28.7"
+    },
+    "183": {
+      "name": "Rudoni",
+      "club": "COV",
+      "position": 3,
+      "now_cost": 50,
+      "form": "3.8",
+      "total_points": 84,
+      "minutes": 1374,
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "news": "",
+      "selected_by_percent": "3.3"
     },
     "212": {
       "name": "Hughes",
       "club": "CRY",
       "position": 3,
       "now_cost": 41,
-      "form": "0.3",
-      "total_points": 6,
-      "minutes": 64,
+      "form": "0.5",
+      "total_points": 8,
+      "minutes": 150,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "5.2"
+      "selected_by_percent": "4.7"
     },
     "229": {
       "name": "Tarkowski",
       "club": "EVE",
       "position": 2,
       "now_cost": 61,
-      "form": "2.3",
-      "total_points": 66,
-      "minutes": 1299,
+      "form": "2.5",
+      "total_points": 67,
+      "minutes": 1389,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
@@ -2584,8 +2607,8 @@
       "position": 1,
       "now_cost": 45,
       "form": "2.3",
-      "total_points": 57,
-      "minutes": 1620,
+      "total_points": 59,
+      "minutes": 1705,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
@@ -2596,65 +2619,52 @@
       "club": "IPS",
       "position": 2,
       "now_cost": 38,
-      "form": "2.4",
-      "total_points": 37,
-      "minutes": 1575,
+      "form": "2.2",
+      "total_points": 38,
+      "minutes": 1661,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "8.0"
+      "selected_by_percent": "7.9"
     },
     "277": {
       "name": "Egan",
       "club": "HUL",
       "position": 2,
       "now_cost": 39,
-      "form": "4.0",
-      "total_points": 62,
-      "minutes": 1352,
+      "form": "5.0",
+      "total_points": 68,
+      "minutes": 1435,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "5.6"
-    },
-    "286": {
-      "name": "Belloumi",
-      "club": "HUL",
-      "position": 3,
-      "now_cost": 50,
-      "form": "2.5",
-      "total_points": 73,
-      "minutes": 1214,
-      "status": "a",
-      "chance_of_playing_next_round": 100,
-      "news": "",
-      "selected_by_percent": "5.7"
+      "selected_by_percent": "5.5"
     },
     "289": {
       "name": "Crooks",
       "club": "HUL",
       "position": 3,
       "now_cost": 43,
-      "form": "2.8",
-      "total_points": 27,
-      "minutes": 929,
+      "form": "3.2",
+      "total_points": 30,
+      "minutes": 1012,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "0.7"
+      "selected_by_percent": "0.6"
     },
     "306": {
       "name": "Greaves",
       "club": "IPS",
       "position": 2,
       "now_cost": 38,
-      "form": "0.8",
-      "total_points": 9,
-      "minutes": 727,
+      "form": "1.2",
+      "total_points": 12,
+      "minutes": 813,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "1.1"
+      "selected_by_percent": "1.0"
     },
     "316": {
       "name": "Emersonn",
@@ -2662,8 +2672,8 @@
       "position": 4,
       "now_cost": 52,
       "form": "0.8",
-      "total_points": 46,
-      "minutes": 964,
+      "total_points": 47,
+      "minutes": 977,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
@@ -2674,35 +2684,35 @@
       "club": "LEE",
       "position": 2,
       "now_cost": 50,
-      "form": "4.0",
-      "total_points": 91,
-      "minutes": 1435,
+      "form": "4.7",
+      "total_points": 95,
+      "minutes": 1525,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "13.4"
+      "selected_by_percent": "13.6"
     },
     "332": {
       "name": "Justin",
       "club": "LEE",
       "position": 2,
       "now_cost": 46,
-      "form": "4.3",
-      "total_points": 87,
-      "minutes": 1488,
+      "form": "4.7",
+      "total_points": 89,
+      "minutes": 1578,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "4.1"
+      "selected_by_percent": "4.0"
     },
     "334": {
       "name": "Muharemović",
       "club": "LEE",
       "position": 2,
       "now_cost": 56,
-      "form": "4.3",
-      "total_points": 92,
-      "minutes": 1620,
+      "form": "4.5",
+      "total_points": 94,
+      "minutes": 1710,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
@@ -2713,20 +2723,20 @@
       "club": "LEE",
       "position": 4,
       "now_cost": 66,
-      "form": "6.0",
-      "total_points": 91,
-      "minutes": 1545,
+      "form": "7.7",
+      "total_points": 103,
+      "minutes": 1635,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "33.2"
+      "selected_by_percent": "33.8"
     },
     "356": {
       "name": "Virgil",
       "club": "LIV",
       "position": 2,
       "now_cost": 63,
-      "form": "0.5",
+      "form": "0.2",
       "total_points": 56,
       "minutes": 1260,
       "status": "d",
@@ -2739,26 +2749,26 @@
       "club": "LIV",
       "position": 2,
       "now_cost": 54,
-      "form": "3.2",
-      "total_points": 73,
-      "minutes": 1582,
+      "form": "2.8",
+      "total_points": 75,
+      "minutes": 1665,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "13.1"
+      "selected_by_percent": "12.3"
     },
     "366": {
       "name": "Wirtz",
       "club": "LIV",
       "position": 3,
-      "now_cost": 81,
-      "form": "6.3",
-      "total_points": 105,
-      "minutes": 1430,
+      "now_cost": 82,
+      "form": "5.7",
+      "total_points": 111,
+      "minutes": 1517,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "40.0"
+      "selected_by_percent": "39.3"
     },
     "368": {
       "name": "Szoboszlai",
@@ -2766,12 +2776,12 @@
       "position": 3,
       "now_cost": 69,
       "form": "5.0",
-      "total_points": 78,
-      "minutes": 1278,
+      "total_points": 80,
+      "minutes": 1365,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "18.8"
+      "selected_by_percent": "17.9"
     },
     "379": {
       "name": "Isak",
@@ -2779,32 +2789,19 @@
       "position": 4,
       "now_cost": 90,
       "form": "2.0",
-      "total_points": 80,
-      "minutes": 1403,
+      "total_points": 82,
+      "minutes": 1469,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "18.1"
-    },
-    "387": {
-      "name": "O'Reilly",
-      "club": "MCI",
-      "position": 2,
-      "now_cost": 61,
-      "form": "3.3",
-      "total_points": 38,
-      "minutes": 671,
-      "status": "a",
-      "chance_of_playing_next_round": 100,
-      "news": "",
-      "selected_by_percent": "7.2"
+      "selected_by_percent": "17.2"
     },
     "388": {
       "name": "Guéhi",
       "club": "MCI",
       "position": 2,
       "now_cost": 58,
-      "form": "4.3",
+      "form": "2.8",
       "total_points": 67,
       "minutes": 1440,
       "status": "a",
@@ -2817,13 +2814,13 @@
       "club": "MCI",
       "position": 2,
       "now_cost": 55,
-      "form": "3.7",
+      "form": "2.3",
       "total_points": 71,
       "minutes": 1186,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "17.1"
+      "selected_by_percent": "17.4"
     },
     "399": {
       "name": "Cherki",
@@ -2843,35 +2840,35 @@
       "club": "MCI",
       "position": 4,
       "now_cost": 159,
-      "form": "7.8",
+      "form": "6.5",
       "total_points": 128,
       "minutes": 1609,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "78.4"
+      "selected_by_percent": "78.9"
     },
     "426": {
       "name": "B.Fernandes",
       "club": "MUN",
       "position": 3,
       "now_cost": 118,
-      "form": "8.2",
-      "total_points": 100,
-      "minutes": 1530,
+      "form": "8.3",
+      "total_points": 102,
+      "minutes": 1620,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "21.7"
+      "selected_by_percent": "21.8"
     },
     "427": {
       "name": "Mbeumo",
       "club": "MUN",
       "position": 3,
       "now_cost": 75,
-      "form": "3.7",
-      "total_points": 70,
-      "minutes": 1389,
+      "form": "4.2",
+      "total_points": 77,
+      "minutes": 1479,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
@@ -2882,7 +2879,7 @@
       "club": "MUN",
       "position": 3,
       "now_cost": 76,
-      "form": "2.7",
+      "form": "2.5",
       "total_points": 63,
       "minutes": 883,
       "status": "d",
@@ -2895,9 +2892,9 @@
       "club": "MUN",
       "position": 3,
       "now_cost": 69,
-      "form": "5.5",
-      "total_points": 44,
-      "minutes": 664,
+      "form": "5.8",
+      "total_points": 46,
+      "minutes": 754,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
@@ -2908,20 +2905,20 @@
       "club": "NEW",
       "position": 2,
       "now_cost": 53,
-      "form": "4.2",
+      "form": "3.7",
       "total_points": 82,
       "minutes": 1619,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "17.7"
+      "selected_by_percent": "18.3"
     },
     "452": {
       "name": "Bruno G.",
       "club": "ARS",
       "position": 3,
       "now_cost": 67,
-      "form": "3.2",
+      "form": "2.8",
       "total_points": 52,
       "minutes": 946,
       "status": "a",
@@ -2934,26 +2931,26 @@
       "club": "NEW",
       "position": 3,
       "now_cost": 68,
-      "form": "9.2",
+      "form": "6.7",
       "total_points": 115,
       "minutes": 1585,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "30.5"
+      "selected_by_percent": "31.6"
     },
     "480": {
       "name": "Gibbs-White",
       "club": "NFO",
       "position": 3,
       "now_cost": 79,
-      "form": "4.3",
-      "total_points": 80,
-      "minutes": 1530,
+      "form": "3.3",
+      "total_points": 82,
+      "minutes": 1615,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "13.8"
+      "selected_by_percent": "12.7"
     },
     "483": {
       "name": "Ndoye",
@@ -2973,13 +2970,13 @@
       "club": "TOT",
       "position": 1,
       "now_cost": 45,
-      "form": "3.5",
+      "form": "3.0",
       "total_points": 74,
       "minutes": 1620,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "15.6"
+      "selected_by_percent": "16.4"
     },
     "497": {
       "name": "Dubravka",
@@ -2992,27 +2989,40 @@
       "status": "i",
       "chance_of_playing_next_round": 0,
       "news": "Knee injury - Expected back 3 Jan",
-      "selected_by_percent": "12.0"
+      "selected_by_percent": "11.9"
+    },
+    "534": {
+      "name": "Hume",
+      "club": "SUN",
+      "position": 2,
+      "now_cost": 42,
+      "form": "5.7",
+      "total_points": 70,
+      "minutes": 1443,
+      "status": "a",
+      "chance_of_playing_next_round": null,
+      "news": "",
+      "selected_by_percent": "4.3"
     },
     "566": {
       "name": "Silva",
       "club": "BOU",
       "position": 2,
       "now_cost": 53,
-      "form": "5.5",
+      "form": "4.0",
       "total_points": 85,
       "minutes": 1620,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "7.9"
+      "selected_by_percent": "8.6"
     },
     "567": {
       "name": "Horníček",
       "club": "NEW",
       "position": 1,
       "now_cost": 50,
-      "form": "2.8",
+      "form": "2.5",
       "total_points": 59,
       "minutes": 1620,
       "status": "a",
@@ -3025,33 +3035,33 @@
       "club": "HUL",
       "position": 1,
       "now_cost": 48,
-      "form": "4.7",
-      "total_points": 88,
-      "minutes": 1620,
+      "form": "5.7",
+      "total_points": 97,
+      "minutes": 1703,
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "15.2"
+      "selected_by_percent": "15.5"
     },
     "579": {
       "name": "Araujo",
       "club": "LIV",
       "position": 2,
       "now_cost": 55,
-      "form": "2.5",
-      "total_points": 66,
-      "minutes": 1199,
+      "form": "2.7",
+      "total_points": 69,
+      "minutes": 1286,
       "status": "a",
       "chance_of_playing_next_round": 100,
       "news": "",
-      "selected_by_percent": "5.0"
+      "selected_by_percent": "4.9"
     },
     "586": {
       "name": "Mendy",
       "club": "HUL",
       "position": 2,
       "now_cost": 41,
-      "form": "4.3",
+      "form": "3.3",
       "total_points": 65,
       "minutes": 1112,
       "status": "i",
@@ -3064,12 +3074,12 @@
       "club": "LIV",
       "position": 3,
       "now_cost": 79,
-      "form": "2.0",
-      "total_points": 44,
-      "minutes": 965,
-      "status": "d",
-      "chance_of_playing_next_round": 75,
-      "news": "Leg injury - 75% chance of playing",
+      "form": "1.2",
+      "total_points": 46,
+      "minutes": 1052,
+      "status": "a",
+      "chance_of_playing_next_round": 100,
+      "news": "",
       "selected_by_percent": "1.8"
     },
     "634": {
@@ -3096,7 +3106,7 @@
       "status": "a",
       "chance_of_playing_next_round": null,
       "news": "",
-      "selected_by_percent": "0.3"
+      "selected_by_percent": "0.2"
     }
   }
 }
